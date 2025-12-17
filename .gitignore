@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+*.jpg
+!frame.jpg
+1/
+2/
+*.log
